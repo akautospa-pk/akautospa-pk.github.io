@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" sizes="192x192" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="apple-mobile-web-app-title" content="AK Auto Spa">
+<title>AK Auto Spa | Car Care Products & Detailing</title>
+<meta name="description" content="AK Auto Spa: car polish, wax, tyre care products and car detailing. Order on WhatsApp.">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:Arial,Helvetica,sans-serif;background:#e6eaef;color:#26303d;line-height:1.5}
+.wrap{max-width:1050px;margin:auto;padding:0 14px}
+header{background:#27477a;color:#fff;padding:14px 0}
+.top{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:center}
+.logo{font-size:1.5rem;font-weight:800}
+.btn{display:inline-block;border:0;border-radius:6px;padding:10px 16px;background:#c4432f;color:#fff;font:bold .95rem Arial;text-decoration:none;cursor:pointer}
+.green{background:#1d8a4a}
+.hero{background:linear-gradient(135deg,#27477a,#4a6d9e);color:#fff;padding:34px 0;text-align:center}
+.hero h1{font-size:clamp(1.6rem,6vw,2.6rem);margin-bottom:16px}
+input,select{width:100%;padding:11px;border:1px solid #b9c3d0;border-radius:6px;font:inherit;background:#fff;color:#26303d}
+.hero input{max-width:520px}
+h2{margin:28px 0 12px;font-size:1.3rem}
+.cats{display:flex;flex-wrap:wrap;gap:8px}
+.cats button{border:1px solid #27477a;background:#f6f8fa;color:#27477a;border-radius:20px;padding:8px 16px;cursor:pointer;font:inherit}
+.cats .on{background:#27477a;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px;margin-top:14px}
+.card{background:#f8f9fb;border:1px solid #cdd5df;border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.pic{height:140px;background:#d3dbe6;display:grid;place-items:center;font-size:2.8rem}
+.pic img{width:100%;height:140px;object-fit:cover}
+.body{padding:10px;display:flex;flex-direction:column;gap:6px;flex:1}
+.body h3{font-size:1rem;color:#27477a}
+.price{color:#1d8a4a;font-weight:bold}
+.body .btn{margin-top:auto;text-align:center}
+.box{background:#f8f9fb;border:1px solid #cdd5df;border-radius:8px;padding:18px;margin-top:28px;display:grid;gap:10px}
+[hidden]{display:none!important}
+.row{display:flex;justify-content:space-between;gap:8px;align-items:center;border-bottom:1px solid #cdd5df;padding:6px 0}
+footer{background:#1f2f49;color:#fff;margin-top:36px;padding:26px 0;text-align:center}
+footer a{color:#cfe0ff}
+dialog{margin:auto;width:min(440px,94%);max-height:92vh;overflow:auto;border:0;border-radius:10px;padding:18px;color:#26303d;background:#f8f9fb}
+dialog::backdrop{background:#0008}
+dialog form{display:grid;gap:9px}
+</style>
+</head>
+<body>
+<header><div class="wrap top"><span class="logo">AK Auto Spa</span><div><button class="btn" id="adminBtn">Admin</button> <a class="btn green" id="waTop">WhatsApp</a></div></div></header>
+
+<div class="hero"><div class="wrap">
+  <h1>Car care products & detailing</h1>
+  <input id="search" type="search" placeholder="Search polish, wax, tyre shine..." aria-label="Search products">
+</div></div>
+
+<main class="wrap">
+  <section class="box" id="login" hidden>
+    <b>Admin login</b>
+    <input id="email" type="email" placeholder="Admin email" aria-label="Admin email">
+    <input id="pass" type="password" placeholder="Password" aria-label="Password">
+    <button class="btn" id="enter">Login</button>
+    <p id="msg" role="status"></p>
+  </section>
+
+  <section class="box" id="panel" hidden>
+    <b>Admin panel</b>
+    <input id="pname" placeholder="Product name" aria-label="Product name">
+    <input id="pcat" placeholder="Category (Polish, Tyre, Wax...)" aria-label="Category">
+    <input id="pprice" placeholder="Price (e.g. Rs 1200)" aria-label="Price">
+    <input id="pimg" type="file" accept="image/*" aria-label="Product photo">
+    <button class="btn" id="save">Save product</button>
+    <div id="rows"></div>
+    <b>Orders</b>
+    <div id="orders"></div>
+    <button class="btn" id="logout">Logout</button>
+  </section>
+
+  <h2>Categories</h2>
+  <div class="cats" id="cats"></div>
+  <h2>Products</h2>
+  <div class="grid" id="list"></div>
+
+  <section class="box">
+    <b>Car detailing services</b>
+    <p>Exterior wash & wax, paint polishing, interior cleaning, tyre & rim care.</p>
+    <button class="btn green" data-order="Car detailing booking">Book now</button>
+  </section>
+</main>
+
+<dialog id="checkout">
+  <form id="order">
+    <input type="hidden" name="item" id="item">
+    <input type="hidden" name="price" id="itemPrice">
+    <b id="title"></b>
+    <input name="name" placeholder="Full name" aria-label="Full name" autocomplete="name" required>
+    <input name="phone" type="tel" placeholder="Phone number" aria-label="Phone number" autocomplete="tel" required>
+    <input name="house" placeholder="House / flat number" aria-label="House or flat number" required>
+    <input name="street" placeholder="Street name" aria-label="Street name" required>
+    <input name="area" placeholder="Area / block" aria-label="Area or block" required>
+    <input name="city" placeholder="City" aria-label="City" autocomplete="address-level2" required>
+    <input name="quantity" type="number" min="1" value="1" aria-label="Quantity" required>
+    <input name="notes" placeholder="Notes (optional)" aria-label="Notes">
+    <p>Payment: cash on delivery / at service</p>
+    <button class="btn green" id="send">Place order</button>
+    <button class="btn" type="button" id="close">Close</button>
+    <p id="status" role="status"></p>
+  </form>
+</dialog>
+
+<footer><div class="wrap"><b>AK Auto Spa</b><br>WhatsApp: 0337 9780932<br>Email: <a href="mailto:applegernade24@gmail.com">applegernade24@gmail.com</a></div></footer>
+
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+firebase.initializeApp({
+  apiKey:"AIzaSyB0ZDIuR8rNixXj41Q3AfCLEg3XxvB1Dzg",
+  authDomain:"akautospa-eb19d.firebaseapp.com",
+  projectId:"akautospa-eb19d",
+  appId:"1:555310292180:web:548fd01fe0df8f1a182f41"
+});
+const auth = firebase.auth(), db = firebase.firestore();
+const ADMIN = "applegernade24@gmail.com", WHATSAPP = "923379780932";
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => "&#" + c.charCodeAt(0) + ";");
+const ICONS = {Polish:"✨", Tyre:"🛞", Wax:"🧴"};
+let products = [], cat = "All", admin = false, editing = null, photo = "", stopOrders = null, empty = "Loading...";
+
+function render(){
+  const cats = ["All", ...new Set(products.map(p => p.category))];
+  if (!cats.includes(cat)) cat = "All";
+  $("cats").innerHTML = cats.map(c => `<button class="${c===cat?"on":""}" data-cat="${esc(c)}">${esc(c)}</button>`).join("");
+  const q = $("search").value.toLowerCase();
+  $("list").innerHTML = products.filter(p => (cat==="All" || p.category===cat) && (p.name+" "+p.category).toLowerCase().includes(q)).map(p => `
+    <div class="card">
+      <div class="pic">${p.image ? `<img src="${esc(p.image)}" alt="${esc(p.name)}">` : ICONS[p.category] || "🚗"}</div>
+      <div class="body"><h3>${esc(p.name)}</h3><span class="price">${esc(p.price || "Ask for price")}</span>
+      <button class="btn green" data-order="${esc(p.name)}" data-price="${esc(p.price)}">Order now</button></div>
+    </div>`).join("") || `<p>${empty}</p>`;
+  $("rows").innerHTML = products.map(p => `<div class="row"><span>${esc(p.name)}</span><span><button data-edit="${p.id}">Edit</button> <button data-del="${p.id}">Delete</button></span></div>`).join("");
+}
+db.collection("products").onSnapshot(snap => {
+  products = snap.docs.map(d => ({...d.data(), id:d.id}));
+  empty = "No products yet."; render();
+}, () => { empty = "Products could not be loaded."; render(); });
+
+auth.onAuthStateChanged(user => {
+  admin = !!user && user.email === ADMIN;
+  $("panel").hidden = !admin;
+  if (stopOrders) { stopOrders(); stopOrders = null; }
+  $("orders").innerHTML = "";
+  if (!admin) return;
+  $("login").hidden = true;
+  stopOrders = db.collection("orders").orderBy("time","desc").limit(100).onSnapshot(snap => {
+    $("orders").innerHTML = snap.docs.map(d => { const o = d.data(); return `<div class="row"><span><b>${esc(o.item)} × ${esc(o.quantity)}</b> ${esc(o.price)}<br>${esc(o.name)}, ${esc(o.phone)}<br>${esc(o.house)}, ${esc(o.street)}, ${esc(o.area)}, ${esc(o.city)}<br>${esc(o.notes)} ${esc(new Date(o.time).toLocaleString())}</span><button data-done="${d.id}">Done</button></div>`; }).join("") || "No orders yet.";
+  }, () => { $("orders").textContent = "Orders could not be loaded. Check the database rules."; });
+});
+
+$("search").oninput = render;
+$("cats").onclick = e => { if (e.target.dataset.cat) { cat = e.target.dataset.cat; render(); } };
+$("adminBtn").onclick = () => { if (!admin) $("login").hidden = !$("login").hidden; };
+$("enter").onclick = async () => {
+  $("msg").textContent = "Signing in...";
+  try { await auth.signInWithEmailAndPassword($("email").value.trim(), $("pass").value); $("msg").textContent = $("pass").value = ""; }
+  catch { $("msg").textContent = "Wrong email or password."; }
+};
+$("logout").onclick = () => auth.signOut();
+
+function clearForm(){ editing = null; photo = ""; ["pname","pcat","pprice","pimg"].forEach(i => $(i).value = ""); }
+$("pimg").onchange = e => {
+  const file = e.target.files[0]; if (!file) return;
+  const img = new Image();
+  $("save").disabled = true;
+  img.onload = () => {
+    const k = Math.min(1, 450 / Math.max(img.width, img.height)), c = document.createElement("canvas");
+    c.width = img.width * k; c.height = img.height * k;
+    c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+    photo = c.toDataURL("image/jpeg", .7);
+    URL.revokeObjectURL(img.src); $("save").disabled = false;
+  };
+  img.onerror = () => { $("save").disabled = false; alert("This photo could not be read."); };
+  img.src = URL.createObjectURL(file);
+};
+$("save").onclick = async () => {
+  const name = $("pname").value.trim(); if (!name) return $("pname").focus();
+  $("save").disabled = true; $("save").textContent = "Saving...";
+  const data = {name, category:$("pcat").value.trim() || "Other", price:$("pprice").value.trim(), image:photo};
+  try {
+    const col = db.collection("products");
+    await (editing ? col.doc(editing).set(data) : col.add(data));
+    clearForm();
+  } catch { alert("Not saved. Check the database rules and your login."); }
+  $("save").disabled = false; $("save").textContent = "Save product";
+};
+$("panel").addEventListener("click", async e => {
+  const {edit, del, done} = e.target.dataset;
+  if (del && confirm("Delete this product?")) await db.collection("products").doc(del).delete();
+  if (done && confirm("Remove this order?")) await db.collection("orders").doc(done).delete();
+  if (edit) {
+    const p = products.find(x => x.id === edit); editing = edit; photo = p.image;
+    $("pname").value = p.name; $("pcat").value = p.category; $("pprice").value = p.price; $("pname").focus();
+  }
+});
+
+document.addEventListener("click", e => {
+  const {order, price} = e.target.dataset;
+  if (!order) return;
+  $("order").reset(); $("item").value = order; $("itemPrice").value = price || "";
+  $("title").textContent = "Order: " + order + (price ? " (" + price + ")" : "");
+  $("status").textContent = ""; $("send").disabled = false;
+  $("checkout").showModal();
+});
+$("close").onclick = () => $("checkout").close();
+$("order").onsubmit = async e => {
+  e.preventDefault();
+  $("send").disabled = true; $("status").textContent = "Sending...";
+  const o = Object.fromEntries(new FormData($("order")));
+  o.time = Date.now();
+  try {
+    await db.collection("orders").add(o);
+    $("status").textContent = "Thank you! Your order has been received. We will call you to confirm.";
+    // email alert to the owner
+    fetch("https://formsubmit.co/ajax/" + ADMIN, {method:"POST", headers:{"Content-Type":"application/json", Accept:"application/json"}, body:JSON.stringify({_subject:"New order: " + o.item, ...o, time:new Date(o.time).toLocaleString()})}).catch(() => {});
+  } catch {
+    $("status").textContent = "Order was not sent. Please try again or call 0337 9780932.";
+    $("send").disabled = false;
+  }
+};
+const wa = t => "https://wa.me/" + WHATSAPP + "?text=" + encodeURIComponent(t);
+$("waTop").href = wa("Hello AK Auto Spa");
+render();
+</script>
+</body>
+</html>
